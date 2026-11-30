@@ -20,4 +20,3 @@ DNS 生效后，在 Pages 设置中确认自定义域名并启用 HTTPS。
 ## 更新下载版本
 
 覆盖 `downloads/doubao-canvas-workbench-portable.zip` 后提交并推送，网站下载按钮会提供新版本。
-
